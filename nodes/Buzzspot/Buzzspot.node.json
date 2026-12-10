@@ -1,0 +1,18 @@
+{
+	"node": "@buzzspot/n8n-nodes-buzzspot.buzzspot",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Communication", "Sales", "Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://www.buzzspot.co/integrations"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://www.buzzspot.co/integrations"
+			}
+		]
+	}
+}
